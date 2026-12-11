@@ -5,3 +5,5 @@ dist
 chrome-profile
 latest-ids.json
 geo-cache.json
+
+graphify-out/
